@@ -1,8 +1,31 @@
+import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
+import { motion, AnimatePresence } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
 
+const heroImages = [
+    '/product_image/product_1.jpeg',
+    '/product_image/product_2.jpeg',
+    '/product_image/product_3.jpeg',
+    '/product_image/product_4.jpeg',
+    '/product_image/product_5.jpeg'
+]
+
+const sideImages = [
+    '/product_image/product_6.jpeg',
+    '/product_image/product_7.jpeg'
+]
+
 export default function Hero() {
+    const [currentIndex, setCurrentIndex] = useState(0)
+
+    useEffect(() => {
+        const timer = setInterval(() => {
+            setCurrentIndex((prev) => (prev + 1) % heroImages.length)
+        }, 5000) // Change image every 5 seconds
+        return () => clearInterval(timer)
+    }, [])
+
     return (
         <section className="relative min-h-screen w-full overflow-hidden bg-cream-50 flex flex-col justify-center items-center transition-colors duration-500">
             
@@ -14,7 +37,7 @@ export default function Hero() {
                 className="absolute left-8 top-1/2 -translate-y-1/2 flex flex-col items-center gap-16 z-20 hidden lg:flex"
             >
                 <div className="flex flex-col gap-16 tracking-[0.2em] text-[10px] font-sans uppercase text-cream-600">
-                    <a href="#" className="hover:text-primary transition-colors transform -rotate-90 origin-center whitespace-nowrap">Instagramm</a>
+                    <a href="#" className="hover:text-primary transition-colors transform -rotate-90 origin-center whitespace-nowrap">Instagram</a>
                     <a href="#" className="hover:text-primary transition-colors transform -rotate-90 origin-center whitespace-nowrap">Facebook</a>
                     <a href="#" className="hover:text-primary transition-colors transform -rotate-90 origin-center whitespace-nowrap">Twitter</a>
                 </div>
@@ -28,7 +51,7 @@ export default function Hero() {
                 className="absolute left-10 bottom-32 z-20 hidden lg:block"
             >
                  <span className="-rotate-90 block origin-bottom-left text-4xl font-serif text-cream-950/10 tracking-widest pl-10">
-                     2022
+                     2024
                  </span>
             </motion.div>
 
@@ -43,10 +66,10 @@ export default function Hero() {
                     className="lg:col-span-3 lg:col-start-2 z-30 mt-32 lg:mt-0 px-4 lg:px-0"
                 >
                     <span className="text-primary text-[10px] font-black tracking-[0.2em] uppercase mb-6 block">
-                        New Collection
+                        Spring Collection '24
                     </span>
                     <p className="text-cream-800 text-sm leading-loose mb-10 max-w-[260px] font-sans font-light">
-                        Read how to sparkle this spring, the best selections according to your preferences
+                        Discover silhouettes that celebrate the essence of modern femininity and heritage craftsmanship.
                     </p>
                     <Link 
                         to="/products"
@@ -63,52 +86,44 @@ export default function Hero() {
                     transition={{ duration: 1.5, ease: "easeOut" }}
                     className="lg:col-span-5 lg:col-start-5 relative h-[50vh] lg:h-[75vh] w-full max-w-[450px] mx-auto z-10 mt-16 lg:mt-0"
                 >
-                    <img 
-                        src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80" 
-                        alt="Alexandra Bruinci" 
-                        className="w-full h-full object-cover filter grayscale opacity-90 shadow-2xl"
-                    />
-                    
-                    {/* Overlapping Text: Alexandra Bruinci */}
-                    <motion.h1 
-                        initial={{ opacity: 0, x: -50 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 1.2, delay: 0.8 }}
-                        className="absolute text-5xl md:text-7xl lg:text-[6rem] font-serif text-primary whitespace-nowrap -left-4 lg:-left-[45%] top-[10%] z-20 pointer-events-none"
-                        style={{ lineHeight: '0.9', fontWeight: 300 }}
-                    >
-                        ALEXANDRA BRUINCI
-                    </motion.h1>
-
-                    {/* Overlapping Text: Fashion Inspiration */}
-                    <motion.h2 
-                        initial={{ opacity: 0, x: 50 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 1.2, delay: 1 }}
-                        className="absolute text-4xl md:text-6xl lg:text-[5rem] font-serif text-primary whitespace-nowrap -right-4 lg:-right-[65%] bottom-[5%] z-20 pointer-events-none"
-                        style={{ lineHeight: '0.9', fontWeight: 300 }}
-                    >
-                        FASHION INSPIRATION
-                    </motion.h2>
+                    <div className="relative w-full h-full overflow-hidden shadow-2xl">
+                        <AnimatePresence mode='wait'>
+                            <motion.img 
+                                key={currentIndex}
+                                src={heroImages[currentIndex]}
+                                alt="Product Show" 
+                                initial={{ opacity: 0, scale: 1.1 }}
+                                animate={{ opacity: 0.9, scale: 1 }}
+                                exit={{ opacity: 0, scale: 0.95 }}
+                                transition={{ duration: 2, ease: "easeInOut" }}
+                                className="w-full h-full object-cover"
+                            />
+                        </AnimatePresence>
+                    </div>
+            
                 </motion.div>
 
-                {/* Right side partial view (VICTORIA MALON) */}
+                {/* Right side partial view */}
                 <motion.div 
                     initial={{ opacity: 0, x: 50 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 1.2, delay: 1.2 }}
                     className="hidden lg:block lg:col-span-3 lg:col-start-10 relative z-0 h-[45vh] w-56 ml-auto self-center mt-20 overflow-hidden"
                 >
-                    <h3 className="absolute top-[20%] -left-[50%] text-3xl font-serif text-primary whitespace-nowrap z-20 pointer-events-none" 
-                        style={{ fontWeight: 300 }}>
-                        VICTORIA MALON
-                    </h3>
-                    <img 
-                        src="https://images.unsplash.com/photo-1512413914595-653c3e6014e7?w=500&q=80" 
-                        alt="Victoria Malon" 
-                        className="w-full h-full object-cover filter grayscale opacity-60"
-                        style={{ objectPosition: 'left center' }}
-                    />
+                    
+                    <AnimatePresence mode='wait'>
+                        <motion.img 
+                            key={(currentIndex + 1) % sideImages.length}
+                            src={sideImages[(currentIndex + 1) % sideImages.length]}
+                            alt="Side Product" 
+                            initial={{ opacity: 0, x: 20 }}
+                            animate={{ opacity: 0.6, x: 0 }}
+                            exit={{ opacity: 0, x: -20 }}
+                            transition={{ duration: 2, ease: "easeInOut" }}
+                            className="w-full h-full object-cover"
+                            style={{ objectPosition: 'left center' }}
+                        />
+                    </AnimatePresence>
                 </motion.div>
             </div>
 
@@ -121,11 +136,11 @@ export default function Hero() {
             >
                 <div className="flex items-center gap-6">
                     <div className="w-8 h-[2px] bg-primary/40" />
-                    <span>Designed by Mihaela Pauso</span>
+                    <span>Curated by Siarah Studio</span>
                 </div>
                 <div className="flex items-center gap-6 hidden md:flex">
                     <div className="w-8 h-[2px] bg-primary/40" />
-                    <span>Photo by Richard Kreis</span>
+                    <span>Visuals for Heritage</span>
                 </div>
                 <div className="hidden lg:block absolute right-24 pointer-events-auto">
                     <ArrowRight className="text-primary hover:text-cream-950 transition-colors cursor-pointer" size={32} strokeWidth={1} />

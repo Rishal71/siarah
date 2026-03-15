@@ -5,7 +5,7 @@ import { Heart, Star, ShoppingBag, ArrowRight } from 'lucide-react'
 const featuredProducts = [
     {
         id: 1,
-        name: 'Floral Midi Dress',
+        name: 'Vintage Silk Shirt',
         price: 89.99,
         originalPrice: 120,
         rating: 4.8,
@@ -13,11 +13,11 @@ const featuredProducts = [
         tag: 'Bestseller',
         colors: ['#E6D5C3', '#D4AF37', '#2D2926'],
         sizes: ['XS', 'S', 'M', 'L'],
-        image: 'https://images.unsplash.com/photo-1572804013427-4d7ca7268217?w=800&q=80',
+        image: '/product_image/product_2.jpeg',
     },
     {
         id: 2,
-        name: 'Silk Evening Gown',
+        name: 'Velvet Evening Blazer',
         price: 159.99,
         originalPrice: 220,
         rating: 4.9,
@@ -25,11 +25,11 @@ const featuredProducts = [
         tag: 'New Arrival',
         colors: ['#2D2926', '#C2B280', '#FFFFFF'],
         sizes: ['S', 'M', 'L'],
-        image: 'https://images.unsplash.com/photo-1566479691618-7c607a45a5e8?w=800&q=80',
+        image: '/product_image/product_3.jpeg',
     },
     {
         id: 3,
-        name: 'Linen Sundress',
+        name: 'Linen Summer Shorts',
         price: 64.99,
         originalPrice: null,
         rating: 4.7,
@@ -37,11 +37,11 @@ const featuredProducts = [
         tag: 'Summer Pick',
         colors: ['#FDFCF9', '#E6DEC9', '#D6CAAA'],
         sizes: ['XS', 'S', 'M', 'L', 'XL'],
-        image: 'https://images.unsplash.com/photo-1496747492877-6e3e60f0c8ca?w=800&q=80',
+        image: '/product_image/product_4.jpeg',
     },
     {
         id: 4,
-        name: 'Classic Wrap Dress',
+        name: 'Cashmere Knit Sweater',
         price: 79.99,
         originalPrice: 110,
         rating: 4.6,
@@ -49,7 +49,7 @@ const featuredProducts = [
         tag: 'Sale',
         colors: ['#8D815A', '#57503A', '#2D2926'],
         sizes: ['S', 'M', 'L'],
-        image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80',
+        image: '/product_image/product_5.jpeg',
     },
 ]
 

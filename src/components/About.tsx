@@ -56,14 +56,14 @@ export default function About() {
                         className="relative h-[600px] w-full max-w-lg mx-auto lg:mx-0"
                     >
                         <img
-                            src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80"
+                            src="/product_image/product_6.jpeg"
                             alt="Siarah Brand Story"
-                            className="absolute top-0 left-0 w-4/5 h-4/5 object-cover filter grayscale hover:grayscale-0 transition-all duration-1000"
+                            className="absolute top-0 left-0 w-4/5 h-4/5 object-cover transition-all duration-1000"
                         />
                         <img
-                            src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80"
+                            src="/product_image/product_7.jpeg"
                             alt="Siarah Collection"
-                            className="absolute bottom-0 right-0 w-2/3 h-2/3 object-cover shadow-2xl border-[8px] border-cream-50 filter grayscale hover:grayscale-0 transition-all duration-1000"
+                            className="absolute bottom-0 right-0 w-2/3 h-2/3 object-cover shadow-2xl border-[8px] border-cream-50 transition-all duration-1000"
                         />
                         {/* Floating badge */}
                         <motion.div 

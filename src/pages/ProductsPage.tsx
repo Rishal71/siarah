@@ -4,13 +4,17 @@ import { Heart, Star, Search, ChevronDown } from 'lucide-react'
 import Footer from '../components/Footer'
 
 const allProducts = [
-    { id: 1, name: 'Floral Midi Dress', price: 89.99, originalPrice: 120, rating: 4.8, reviews: 124, tag: 'Bestseller', category: 'Casual', color: 'Soft Sand', image: 'https://images.unsplash.com/photo-1572804013427-4d7ca7268217?w=500&q=80' },
-    { id: 2, name: 'Silk Evening Gown', price: 159.99, originalPrice: 220, rating: 4.9, reviews: 87, tag: 'New Arrival', category: 'Evening', color: 'Midnight', image: 'https://images.unsplash.com/photo-1566479691618-7c607a45a5e8?w=500&q=80' },
-    { id: 3, name: 'Linen Sundress', price: 64.99, originalPrice: null, rating: 4.7, reviews: 203, tag: 'Summer', category: 'Casual', color: 'Ivory', image: 'https://images.unsplash.com/photo-1496747492877-6e3e60f0c8ca?w=500&q=80' },
-    { id: 4, name: 'Classic Wrap Dress', price: 79.99, originalPrice: 110, rating: 4.6, reviews: 156, tag: 'Sale', category: 'Office', color: 'Taupe', image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&q=80' },
+    { id: 1, name: 'Slim Fit Chinos', price: 59.99, originalPrice: 80, rating: 4.8, reviews: 124, tag: 'Bestseller', category: 'Pants', color: 'Soft Sand', image: '/product_image/pant_1.jpg' },
+    { id: 2, name: 'Classic Straight Fit', price: 49.99, originalPrice: 70, rating: 4.9, reviews: 87, tag: 'New Arrival', category: 'Pants', color: 'Midnight Blue', image: '/product_image/pant_2.jpg' },
+    { id: 3, name: 'Tailored Wool Trousers', price: 129.99, originalPrice: 180, rating: 4.7, reviews: 203, tag: 'Premium', category: 'Pants', color: 'Charcoal', image: '/product_image/pant_3.jpg' },
+    { id: 4, name: 'Modern Cargo Pants', price: 74.99, originalPrice: 110, rating: 4.6, reviews: 156, tag: 'Sale', category: 'Pants', color: 'Olive Green', image: '/product_image/product_1.jpeg' },
+    { id: 5, name: 'Vintage Silk Shirt', price: 89.99, originalPrice: 120, rating: 4.8, reviews: 94, tag: 'Bestseller', category: 'Evening', color: 'Champagne', image: '/product_image/product_2.jpeg' },
+    { id: 6, name: 'Velvet Evening Blazer', price: 159.99, originalPrice: 220, rating: 4.9, reviews: 67, tag: 'New Arrival', category: 'Evening', color: 'Deep Burgundy', image: '/product_image/product_3.jpeg' },
+    { id: 7, name: 'Linen Summer Shorts', price: 64.99, originalPrice: null, rating: 4.7, reviews: 143, tag: 'Summer', category: 'Casual', color: 'Ivory', image: '/product_image/product_4.jpeg' },
+    { id: 8, name: 'Cashmere Knit Sweater', price: 79.99, originalPrice: 110, rating: 4.6, reviews: 112, tag: 'Sale', category: 'Casual', color: 'Taupe', image: '/product_image/product_5.jpeg' },
 ]
 
-const categories = ['All', 'Casual', 'Evening', 'Office']
+const categories = ['All', 'Pants', 'Evening', 'Casual']
 const sortOptions = ['Recommended', 'Low to High', 'High to Low', 'Best Rated']
 const tagColors: Record<string, string> = {
     Bestseller: 'bg-primary text-white',

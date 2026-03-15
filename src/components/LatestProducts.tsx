@@ -5,27 +5,27 @@ import { ArrowRight } from 'lucide-react'
 const latestProducts = [
     {
         id: 1,
-        name: 'Floral Midi Dress',
-        price: '$89.99',
-        image: 'https://images.unsplash.com/photo-1572804013427-4d7ca7268217?w=600&q=80',
+        name: 'Slim Fit Chinos',
+        price: '$59.99',
+        image: '/product_image/pant_1.jpg',
     },
     {
         id: 2,
-        name: 'Silk Evening Gown',
-        price: '$159.99',
-        image: 'https://images.unsplash.com/photo-1566479691618-7c607a45a5e8?w=600&q=80',
+        name: 'Classic Straight Fit',
+        price: '$49.99',
+        image: '/product_image/pant_2.jpg',
     },
     {
         id: 3,
-        name: 'Linen Sundress',
-        price: '$64.99',
-        image: 'https://images.unsplash.com/photo-1496747492877-6e3e60f0c8ca?w=600&q=80',
+        name: 'Tailored Wool Trousers',
+        price: '$129.99',
+        image: '/product_image/pant_3.jpg',
     },
     {
         id: 4,
-        name: 'Classic Wrap Dress',
-        price: '$79.99',
-        image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80',
+        name: 'Modern Cargo Pants',
+        price: '$74.99',
+        image: '/product_image/product_1.jpeg',
     },
 ]
 
@@ -100,7 +100,7 @@ export default function LatestProducts() {
                                 <img
                                     src={product.image}
                                     alt={product.name}
-                                    className="absolute inset-0 w-full h-full object-cover filter grayscale opacity-80 transition-all duration-1000 group-hover:scale-110 group-hover:grayscale-0 group-hover:opacity-100"
+                                    className="absolute inset-0 w-full h-full object-cover transition-all duration-1000 group-hover:scale-110"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-cream-950/80 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
                                 

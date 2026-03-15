@@ -19,8 +19,8 @@ export default function Navbar() {
         { label: 'Products', to: '/products' },
         { label: 'Collections', to: '/products' },
         { label: 'Sale', to: '/products' },
-        { label: 'About', to: '/#about' },
-        { label: 'Contact', to: '/#contact' },
+        { label: 'About', to: '/about' },
+        { label: 'Contact', to: '/contact' },
     ]
 
     const base = isHome && !scrolled

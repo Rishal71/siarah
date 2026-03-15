@@ -7,27 +7,27 @@ const testimonials = [
         name: 'Amira Hassan',
         location: 'Dubai, UAE',
         rating: 5,
-        text: 'The quality of my Silk Evening Gown is absolutely breathtaking. I wore it to a gala and received compliments all night. Siarah has become my go-to for elegant dresses.',
+        text: 'The quality of my Velvet Evening Blazer is absolutely breathtaking. I wore it to a gala and received compliments all night. Siarah has become my go-to for elegant fashion.',
         avatar: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80',
-        dress: 'Silk Evening Gown',
+        dress: 'Velvet Evening Blazer',
     },
     {
         id: 2,
         name: 'Fatima Al-Rashid',
         location: 'Riyadh, KSA',
         rating: 5,
-        text: 'I ordered three dresses and they all fit perfectly. The packaging was beautiful and delivery was super fast. Siarah truly understands what modern women want.',
+        text: 'I ordered three pairs of Slim Fit Chinos and they all fit perfectly. The packaging was beautiful and delivery was super fast. Siarah truly understands quality and comfort.',
         avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80',
-        dress: 'Floral Midi Dress',
+        dress: 'Slim Fit Chinos',
     },
     {
         id: 3,
         name: 'Sara Khalid',
         location: 'Abu Dhabi, UAE',
         rating: 5,
-        text: 'The Linen Sundress is perfect for summer. It\'s lightweight, stylish, and so comfortable. I\'ve worn it on multiple occasions and always get asked where I got it from!',
+        text: 'The Linen Summer Shorts are perfect for the season. Lightweight, stylish, and so comfortable. I\'ve worn them on multiple occasions and always get asked where I got them!',
         avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80',
-        dress: 'Linen Sundress',
+        dress: 'Linen Summer Shorts',
     },
 ]
 
@@ -107,7 +107,7 @@ export default function Testimonials() {
                                     <img
                                         src={t.avatar}
                                         alt={t.name}
-                                        className="w-14 h-14 rounded-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-700"
+                                        className="w-14 h-14 rounded-full object-cover transition-all duration-700"
                                     />
                                     <div>
                                         <div className="font-serif text-cream-950 text-lg uppercase tracking-wide" style={{ fontWeight: 300 }}>{t.name}</div>
