@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+    --color-cream-50: #fdfcf9;
+    --color-cream-100: #f9f6f1;
+    --color-cream-200: #f2ede1;
+    --color-cream-300: #e6dec9;
+    --color-cream-400: #d6caaa;
+    --color-cream-500: #c2b280;
+    --color-cream-600: #a89a6d;
+    --color-cream-700: #8d815a;
+    --color-cream-800: #71674a;
+    --color-cream-900: #57503a;
+    --color-cream-950: #2d2926;
+
+    --color-primary: var(--color-cream-500);
+    --color-secondary: var(--color-cream-200);
+    --color-accent: #d4af37;
+    /* Gold accent */
+
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: 1;
+        }
+    }
+
+    @keyframes slide-in-bottom {
+        from {
+            transform: translateY(2rem);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    --animate-fade-in: fade-in 0.7s ease-out forwards;
+    --animate-slide-up: slide-in-bottom 0.7s ease-out forwards;
+}
+
+.animate-in {
+    animation-fill-mode: forwards;
+}
+
+.fade-in {
+    animation: var(--animate-fade-in);
+}
+
+.slide-in-from-bottom-8 {
+    animation: var(--animate-slide-up);
+}
+
+:root {
+    background-color: var(--color-cream-50);
+    color: var(--color-cream-950);
+}
+
+html {
+    scroll-behavior: smooth;
+}
